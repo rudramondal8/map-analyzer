@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+cache/
+map.osm
+*.osm.gz
+trip[0-9]*.png
